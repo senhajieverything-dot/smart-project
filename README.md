@@ -13,7 +13,7 @@ Valeur ajoutée : estimation de la durée d'irrigation et recommandation par par
 | Dépôt GitHub | https://github.com/senhajieverything-dot/smart-project |
 | Documentation API (Postman, publique) | https://www.postman.com/senhajieverything-6921464/workspace/smart-irrigation-api-sujet-01-equipe-b/collection/60978457-0c53ebcb-a462-4771-ad83-3dc4b471c238 |
 | Collection Postman (JSON) | `documentation/postman/` |
-| Vidéo de démonstration | *à ajouter* |
+| Vidéo de démonstration | https://drive.google.com/file/d/1J6s6VeND2n-B6WxzcAV3US-H2wLArIE4/view?usp=drive_link |
 | Rapports (fonctionnel, conceptuel, technique) | `documentation/rapports/` |
 
 ## Architecture
